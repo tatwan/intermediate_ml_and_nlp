@@ -1,0 +1,6 @@
+flowchart LR
+    U["User utterance"] --> V["TfidfVectorizer<br/>char_wb (2, 5)"]
+    V --> C["LogisticRegression<br/>150 intent probabilities"]
+    C --> G{"max(p) < t ?"}
+    G -- "Yes (low confidence)" --> OOS["Return 'oos'<br/>(decline request)"]
+    G -- "No (max(p) >= t)" --> INT["Return argmax intent<br/>(route request)"]
