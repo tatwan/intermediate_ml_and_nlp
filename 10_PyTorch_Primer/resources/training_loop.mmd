@@ -1,0 +1,6 @@
+flowchart LR
+    Z["1. optimizer.zero_grad()<br/>Clear old .grad buffers"] --> F["2. pred = model(X)<br/>Forward pass"]
+    F --> L["3. loss = loss_fn(pred, Y)<br/>Score error"]
+    L --> B["4. loss.backward()<br/>Compute gradients"]
+    B --> S["5. optimizer.step()<br/>Update weights"]
+    S -- "Next epoch" --> Z

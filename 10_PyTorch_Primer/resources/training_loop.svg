@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" width="920" height="200" role="img" aria-label="Five-line PyTorch training loop cycle">
+  <rect width="920" height="200" fill="#F2F4F7" rx="10"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B1220"/>
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3B4AE0"/>
+    </marker>
+  </defs>
+
+  <!-- Step 1: zero_grad -->
+  <rect x="20" y="34" width="156" height="68" rx="8" fill="#C9F24D" stroke="#0B1220" stroke-width="2"/>
+  <text x="98" y="61" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#0B1220">1. zero_grad()</text>
+  <text x="98" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#0B1220">Clear old .grad</text>
+  <line x1="176" y1="68" x2="198" y2="68" stroke="#0B1220" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: forward -->
+  <rect x="202" y="34" width="154" height="68" rx="8" fill="#FFFFFF" stroke="#3B4AE0" stroke-width="2"/>
+  <text x="279" y="61" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#0B1220">2. model(X)</text>
+  <text x="279" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#47505F">Forward pass</text>
+  <line x1="356" y1="68" x2="378" y2="68" stroke="#0B1220" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: loss -->
+  <rect x="382" y="34" width="156" height="68" rx="8" fill="#FFFFFF" stroke="#3B4AE0" stroke-width="2"/>
+  <text x="460" y="61" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#0B1220">3. loss_fn(pred, Y)</text>
+  <text x="460" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#47505F">Measure error</text>
+  <line x1="538" y1="68" x2="560" y2="68" stroke="#0B1220" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4: backward -->
+  <rect x="564" y="34" width="156" height="68" rx="8" fill="#FFFFFF" stroke="#3B4AE0" stroke-width="2"/>
+  <text x="642" y="61" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#0B1220">4. loss.backward()</text>
+  <text x="642" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#47505F">Compute gradients</text>
+  <line x1="720" y1="68" x2="742" y2="68" stroke="#0B1220" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5: step -->
+  <rect x="746" y="34" width="154" height="68" rx="8" fill="#FFFFFF" stroke="#0B1220" stroke-width="2"/>
+  <text x="823" y="61" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#0B1220">5. optimizer.step()</text>
+  <text x="823" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#47505F">Update weights</text>
+
+  <!-- Loop back arrow -->
+  <path d="M 823 102 L 823 148 L 98 148 L 98 106" fill="none" stroke="#3B4AE0" stroke-width="2" marker-end="url(#arrow-indigo)"/>
+  <rect x="370" y="135" width="180" height="24" rx="6" fill="#F2F4F7"/>
+  <text x="460" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3B4AE0">Repeat for next epoch</text>
+</svg>
