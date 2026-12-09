@@ -1,3 +1,5 @@
+![Gemini_Generated_Image_7lmq7t7lmq7t7lmq](images/Gemini_Generated_Image_7lmq7t7lmq7t7lmq.jpeg)
+
 # Intermediate Machine Learning and Natural Language Processing: labs
 
 Hands-on notebooks for turning text into numbers and building classic, probabilistic, and PyTorch sequence models in
