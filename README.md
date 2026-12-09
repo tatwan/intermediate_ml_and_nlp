@@ -26,6 +26,7 @@ connected inside VS Code.
 | [11_Markov_And_HMM](11_Markov_And_HMM/) | Build a smoothed bigram model, factorize a Bayesian network, and run the Viterbi algorithm and an NLTK HMM | CPU |
 | [12_Lstm_Sequence_Models](12_Lstm_Sequence_Models/) | Measure RNN vanishing gradients, verify LSTM gates, trace shapes, and catch softmax bugs | CPU (GPU faster) |
 | [Capstone_Text_Generation](Capstone_Text_Generation/) | Train a character LSTM with validation checkpointing and benchmark it against a Markov model | CPU (GPU recommended) |
+| [Bonus_Malicious_Urls](Bonus_Malicious_Urls/) | Bonus, self-study: classify URLs with hand-made features and character n-grams, catch a shortcut in the data, and test on unseen websites | CPU |
 
 The classical scikit-learn, NLTK, spaCy, Gensim, and small linear-regression labs run fast on CPU, so keep them on a
 CPU runtime and save Colab GPU time for Labs 04, 06, 12, and the Capstone.

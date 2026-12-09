@@ -11,6 +11,7 @@ These datasets live inside the repository so every lab runs offline once your en
 | CLINC150 license text | `clinc150/LICENSE` | Full CC BY 3.0 Unported license text | `e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76` | Creative Commons Attribution 3.0 Unported. |
 | *Alice's Adventures in Wonderland* | `book/carroll-alice.txt` | 144,395 bytes (144,337 characters after dropping the title line) | `5ce9042c0d8536b072b61d4c7c4e6d70c72d9dbb5f3d816261326d9280749266` | **Public domain** in the United States (Lewis Carroll, 1865). Extracted from the NLTK Gutenberg selection (`nltk/nltk_data`, commit `550b6625bcef1f2abff2ff770a5a0d272c9c6b2a`, no Project Gutenberg header or trademark text). Local copyright law applies outside the United States. |
 | NLTK Gutenberg README | `book/NLTK-GUTENBERG-README.txt` | Provenance record for the Gutenberg extract | `0bbe8db0799fcc3bee6a1dedb20d84477519f4e3c99b1f3156e7ce42c8140fab` | Same NLTK data commit as `carroll-alice.txt`. |
+| Malicious URLs sample | `malicious-urls-sample.csv` | 30,000 URLs with a `type` column (20,031 benign, 4,460 defacement, 4,403 phishing, 1,106 malware) | `05d919a30f03d2b3650871e773825e5826fa512d57d370483d7ade6ba06b4002` | Sampled from the Kaggle *Malicious URLs dataset* (`sid321axn/malicious-urls-dataset`, 651,191 URLs): duplicate URLs dropped (641,119 left), then 30,000 rows drawn per type in proportion with `random_state=42`. The source page states no license. Contains live malicious URLs: read as text only. |
 
 ## Downloaded on first run
 
